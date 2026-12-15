@@ -1,0 +1,7 @@
+# Dados locais de cada pessoa: nunca vão para o repositório
+accounts.json
+perfis/
+assets/
+backups/
+*.log
+*.tmp-claude-contas
